@@ -1,2 +1,2 @@
-Welcome to the SoundRecorder (or easyRecord -> I like this name 👍) wiki!
+Welcome to the SoundRecorder (or easyRecord -> I prefer this name to the first one 👍) wiki!
 
